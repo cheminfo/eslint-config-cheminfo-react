@@ -31,6 +31,21 @@ You can then customise the config for your project.
 
 See https://github.com/cheminfo/eslint-config/tree/main?tab=readme-ov-file#typescript-and-react
 
+### Accessibility (a11y) plugin
+
+This package also exports an optional config for static ARIA accessibility checks using [eslint-plugin-jsx-a11y-x](https://github.com/eslint-community/eslint-plugin-jsx-a11y-x).
+
+You can add it to your project's config after the main `react` config:
+
+```js
+import { defineConfig } from 'eslint/config';
+
+import react from 'eslint-config-cheminfo-react';
+import a11y from 'eslint-config-cheminfo-react/a11y';
+
+export default defineConfig(react, a11y);
+```
+
 ## References
 
 This config extends our base [`eslint-config-cheminfo`](https://github.com/cheminfo/eslint-config) JavaScript config.

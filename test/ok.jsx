@@ -13,6 +13,7 @@ export default function MyComponent(props) {
       <a href="https://example.com/" target="_blank" rel="noreferrer noopener">
         External link {total} ({props.test}) {args}
       </a>
+      <img src="icon.png" alt="With alt" />
     </div>
   );
 }
