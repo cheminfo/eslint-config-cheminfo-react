@@ -1,5 +1,12 @@
 # Changelog
 
+## [21.1.0](https://github.com/cheminfo/eslint-config-cheminfo-react/compare/v21.0.3...v21.1.0) (2026-11-30)
+
+
+### Features
+
+* add a11y optional config ([#95](https://github.com/cheminfo/eslint-config-cheminfo-react/issues/95)) ([59e9415](https://github.com/cheminfo/eslint-config-cheminfo-react/commit/59e94158c46e67e125176e13decc3d1db8f8a407))
+
 ## [21.0.3](https://github.com/cheminfo/eslint-config-cheminfo-react/compare/v21.0.2...v21.0.3) (2026-11-09)
 
 
