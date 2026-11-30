@@ -43,6 +43,7 @@ test('not ok - JS', async () => {
       '@eslint-react/dom-no-unsafe-target-blank',
       '@eslint-react/exhaustive-deps',
       '@eslint-react/immutability',
+      'jsx-a11y-x/alt-text',
       // React is defined but never used
       'no-unused-vars',
     ],

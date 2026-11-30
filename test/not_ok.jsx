@@ -9,6 +9,7 @@ export default function MyComponent(props) {
       <a href="https://example.com/" target="_blank">
         External link
       </a>
+      <img src="icon.png" />
     </div>
   );
 }
